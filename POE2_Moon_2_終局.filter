@@ -1607,7 +1607,7 @@ Import "自定義過濾/自定義配置.filter" Optional
         MinimapIcon 0 Cyan Circle
         PlayEffect Cyan
 
-    Hide # %H1 維里西姆
+    Show # 維里西姆
         Class "Stackable Currency"
         BaseType "Verisium"
         SetTextColor 100 200 255
