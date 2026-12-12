@@ -2589,27 +2589,27 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 單手劍基底 黑暗之刃
+        Show # %H2 單手劍基底 時空之刃|彎刀|梅瑟劍|帝國之劍|熔火短劍|黑暗劍
             Rarity <= Rare
-            BaseType "Dark Blade"
+            BaseType "Temporal Blade" "Machete" "Messer" "Imperial Sword" "Molten Shortsword" "Dark Blade"
             ItemLevel >= 81
             SetBackgroundColor 50 50 0
             SetBorderColor 180 140 40
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 雙手劍基底 終極巨劍
+        Show # %H2 雙手劍基底 原始大劍|宏偉巨劍|神聖長劍|平衡長劍|暴君重劍
             Rarity <= Rare
-            BaseType "Ultra Greatsword"
+            BaseType "Primordial Blade" "Greatsword" "Holy Longsword" "Balanced Longsword" "Tyrant Blade"
             ItemLevel >= 81
             SetBackgroundColor 50 50 0
             SetBorderColor 180 140 40
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 匕首基底 五指短劍
+        Show # %H2 匕首基底 五指短劍|砥鋒匕首|羽翼匕首|風暴匕首|靈體曲刃
             Rarity <= Rare
-            BaseType "Cinquedea"
+            BaseType "Cinquedea" "Honed Dagger" "Winged Dagger" "Storm Dagger" "Spectral Kris"
             ItemLevel >= 81
             SetBackgroundColor 0 50 50
             SetBorderColor 0 155 155 255
@@ -2690,23 +2690,23 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Hide # %H1 單手劍基底 黑暗之刃
+        Hide # %H1 單手劍基底 時空之刃|彎刀|梅瑟劍|帝國之劍|熔火短劍|黑暗劍
             Rarity <= Rare
-            BaseType "Dark Blade"
+            BaseType "Temporal Blade" "Machete" "Messer" "Imperial Sword" "Molten Shortsword" "Dark Blade"
             SetBorderColor 180 140 40
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Hide # %H1 雙手劍基底 終極巨劍
+        Hide # %H1 雙手劍基底 原始大劍|宏偉巨劍|神聖長劍|平衡長劍|暴君重劍
             Rarity <= Rare
-            BaseType "Ultra Greatsword"
+            BaseType "Primordial Blade" "Greatsword" "Holy Longsword" "Balanced Longsword" "Tyrant Blade"
             SetBorderColor 180 140 40
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Hide # %H1 匕首基底 五指短劍
+        Hide # %H1 匕首基底 五指短劍|砥鋒匕首|羽翼匕首|風暴匕首|靈體曲刃
             Rarity <= Rare
-            BaseType "Cinquedea"
+            BaseType "Cinquedea" "Honed Dagger" "Winged Dagger" "Storm Dagger" "Spectral Kris"
             SetBorderColor 0 155 155 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
