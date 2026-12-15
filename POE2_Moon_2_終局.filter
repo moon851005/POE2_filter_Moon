@@ -1652,7 +1652,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄鐵(武器/箭袋)
         Class "Stackable Currency"
-        BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron"
+        BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 220 220 220
@@ -1667,7 +1667,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄皮(護甲/腰帶)
         Class "Stackable Currency"
-        BaseType == "Scarlet Hide" "Incurable Hide" "Undying Hide"
+        BaseType == "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 160 100 50
@@ -1682,7 +1682,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄金(項鍊/戒指)
         Class "Stackable Currency"
-        BaseType == "Vermilion Gold" "Auric Gold" "Eternal Gold"
+        BaseType == "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 255 215 0
@@ -1697,7 +1697,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄其他
         Class "Stackable Currency"
-        BaseType == "Crimson Copper" "Crimson Leather" "Crimson Silver" "Raw Bloodstone" "Mark of Silas"
+        BaseType == "Raw Bloodstone" "Mark of Silas"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 150 150 150
@@ -1709,6 +1709,20 @@ Import "自定義過濾/自定義配置.filter" Optional
         MinimapIcon 2 Grey Circle
         DisableDropSoundIfAlertSound
 
+    Show # 普洛斯彼羅之幣
+        Class "Coin"
+        BaseType == "Prospero's Coin"
+        SetTextColor 121 169 205
+        SetBackgroundColor 26 18 4
+        SetBorderColor 240 192 64
+        SetFontSize 45
+        PlayAlertSoundPositional 9 100
+        CustomAlertSoundOptional "bubu\bubu-加油.mp3" 100
+        CustomAlertSoundOptional "Diablo2\24.mp3" 100
+        CustomAlertSoundOptional "Lelouch\Lelouch-所以.mp3" 100
+        MinimapIcon 2 Grey Circle
+        DisableDropSoundIfAlertSound
+        
     #end
 #L1 5 裝備
     #L2 5.1 傳奇
@@ -2054,37 +2068,37 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
-        Show # 高等有價基底 攻城十字弓|蒼涼十字弓|雙子之弓|雙子十字弓|單挑法杖
+        Show # 高等有價基底 單挑法杖|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
             Rarity == Normal
             ItemLevel >= 81
-            BaseType "Siege Crossbow" "Desolate Crossbow" "Gemini Bow" "Gemini Crossbow" "Dueling Wand"
+            BaseType "Gemini Crossbow" "Dueling Wand" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 0 0
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
-        Show # %H2 有價基底 攻城十字弓|蒼涼十字弓|雙子之弓|雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|瓦爾塔盾|塔赫亞塔盾|艾古亞長矛|巫術師披肩|烏鴉披肩
+        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
             Rarity == Rare
-            BaseType "Siege Crossbow" "Desolate Crossbow" "Gemini Bow" "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Vaal Tower Shield" "Tawhoan Tower Shield" "Akoyan Spear" "Conjurer Mantle" "Corvus Mantle"
+            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 254 224 85
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # %H2 有價基底 攻城十字弓|蒼涼十字弓|雙子之弓|雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|艾古亞長矛|巫術師披肩|烏鴉披肩
+        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
             Rarity == Magic
-            BaseType "Siege Crossbow" "Desolate Crossbow" "Gemini Bow" "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Akoyan Spear" "Conjurer Mantle" "Corvus Mantle"
+            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 49 94 255
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # %H2 有價基底 攻城十字弓|蒼涼十字弓|雙子之弓|雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|艾古亞長矛|巫術師披肩|烏鴉披肩
+        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
             Rarity == Normal
-            BaseType "Siege Crossbow" "Desolate Crossbow" "Gemini Bow" "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Akoyan Spear" "Conjurer Mantle" "Corvus Mantle"
+            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 255 255
