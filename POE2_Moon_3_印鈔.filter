@@ -1652,7 +1652,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄鐵(武器/箭袋)
         Class "Stackable Currency"
-        BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper"
+        BaseType == "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Sanguar Resin"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 220 220 220
@@ -1667,7 +1667,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄皮(護甲/腰帶)
         Class "Stackable Currency"
-        BaseType == "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather"
+        BaseType == "Scarlet Hide" "Incurable Hide" "Undying Hide" "Sanguar Thread"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 160 100 50
@@ -1682,7 +1682,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 重鑄金(項鍊/戒指)
         Class "Stackable Currency"
-        BaseType == "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver"
+        BaseType == "Vermilion Gold" "Auric Gold" "Eternal Gold" "Sanguar Oil"
         SetTextColor 255 220 220
         SetBackgroundColor 50 0 0
         SetBorderColor 255 215 0
