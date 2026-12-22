@@ -504,11 +504,11 @@
         SetBackgroundColor 37 54 112
         SetBorderColor 255 200 0
         SetFontSize 43
-        PlayAlertSoundPositional ShExalted 300
-        CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 300
-        CustomAlertSoundOptional "Diablo2\27.mp3" 300
-        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 300
-        MinimapIcon 1 Orange Diamond
+        PlayAlertSoundPositional ShExalted 150
+        CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 150
+        CustomAlertSoundOptional "Diablo2\27.mp3" 150
+        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 150
+        MinimapIcon 2 Orange Diamond
         PlayEffect Orange
         DisableDropSoundIfAlertSound
 
@@ -523,7 +523,7 @@
         CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 300
         CustomAlertSoundOptional "Diablo2\27.mp3" 300
         CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 300
-        MinimapIcon 0 Orange Diamond
+        MinimapIcon 1 Orange Diamond
         PlayEffect Orange
         DisableDropSoundIfAlertSound
 
