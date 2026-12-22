@@ -1936,15 +1936,15 @@
     #L2 5.3 罕見基底
         Show # 三孔 巨型重槌[信仰之錘]
             Corrupted False
-            Rarity <= Rare
+            Rarity == Normal
             BaseType == "Giant Maul"
             Sockets == 3
             SetTextColor 0 0 0 220
             SetBackgroundColor 255 221 100
             SetBorderColor 255 114 0
             SetFontSize 45
-            MinimapIcon 0 Yellow UpsideDownHouse
-            PlayEffect Yellow Temp
+            MinimapIcon 0 Orange UpsideDownHouse
+            PlayEffect Orange
             PlayAlertSoundPositional 9 300
             CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
             CustomAlertSoundOptional "Diablo2\26.mp3" 300
@@ -2002,6 +2002,7 @@
             DisableDropSoundIfAlertSound
 
         Show # 點機會石基底(重革腰帶[獵首]|實用腰帶[魔血]|巨型重槌[信仰之錘])
+            Corrupted False
             Rarity == Normal
             BaseType == "Heavy Belt" "Utility Belt" "Giant Maul"
             SetTextColor 255 255 255 220
