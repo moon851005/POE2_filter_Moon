@@ -1934,6 +1934,23 @@ Import "自定義過濾/自定義配置.filter" Optional
 
         #end
     #L2 5.3 罕見基底
+        Show # 三孔 巨型重槌[信仰之錘]
+            Corrupted False
+            Rarity <= Rare
+            BaseType == "Giant Maul"
+            Sockets == 3
+            SetTextColor 0 0 0 220
+            SetBackgroundColor 255 221 100
+            SetBorderColor 255 114 0
+            SetFontSize 45
+            MinimapIcon 0 Yellow UpsideDownHouse
+            PlayEffect Yellow Temp
+            PlayAlertSoundPositional 9 300
+            CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
+            CustomAlertSoundOptional "Diablo2\26.mp3" 300
+            CustomAlertSoundOptional "Lelouch\Lelouch-夏陸陸_All Hail Britannia4.mp3" 300
+            DisableDropSoundIfAlertSound
+
         Show # 卓越 雙孔>三孔
             Corrupted False
             Rarity <= Rare
@@ -1945,6 +1962,7 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             MinimapIcon 0 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
+            DisableDropSoundIfAlertSound
 
         Show # 卓越 單孔>雙孔
             Corrupted False
@@ -1957,6 +1975,7 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             MinimapIcon 0 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
+            DisableDropSoundIfAlertSound
 
         Show # 卓越 高品質裝備(26~30)
             Corrupted False
@@ -1982,9 +2001,9 @@ Import "自定義過濾/自定義配置.filter" Optional
             PlayEffect Yellow Temp
             DisableDropSoundIfAlertSound
 
-        Show # 點機會石基底(重革腰帶[獵首]|實用腰帶[魔血])
+        Show # 點機會石基底(重革腰帶[獵首]|實用腰帶[魔血]|巨型重槌[信仰之錘])
             Rarity == Normal
-            BaseType "Heavy Belt" "Utility Belt"
+            BaseType == "Heavy Belt" "Utility Belt" "Giant Maul"
             SetTextColor 255 255 255 220
             SetBackgroundColor 255 114 0 200
             SetBorderColor 255 114 0
@@ -2068,37 +2087,37 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
-        Show # 高等有價基底 單挑法杖|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
+        Show # 高等有價基底 單挑法杖|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
             Rarity == Normal
             ItemLevel >= 81
-            BaseType "Gemini Crossbow" "Dueling Wand" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
+            BaseType "Gemini Crossbow" "Dueling Wand" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 0 0
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
-        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
+        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
             Rarity == Rare
-            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
+            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 254 224 85
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
+        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
             Rarity == Magic
-            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
+            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 49 94 255
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓
+        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
             Rarity == Normal
-            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow"
+            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 255 255
