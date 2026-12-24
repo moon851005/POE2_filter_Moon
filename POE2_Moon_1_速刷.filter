@@ -2098,6 +2098,16 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
+        Show # 高等有價基底 單手槌
+            Rarity == Normal
+            ItemLevel >= 81
+            Class "One Hand Maces"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
         Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
             Rarity == Rare
             BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
