@@ -2035,7 +2035,51 @@
             DisableDropSoundIfAlertSound
 
         #end
-    #L2 5.4 有價基底
+    #L2 5.4 限定基底
+        Show # 破裂迷湖飾品
+            Rarity <= Rare
+            BaseType "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet"
+            SetTextColor 255 255 255 255
+            SetBackgroundColor 0 74 192 120
+            SetBorderColor 255 200 0
+            SetFontSize 41
+            MinimapIcon 1 Purple UpsideDownHouse
+            PlayEffect Purple Temp
+            DisableDropSoundIfAlertSound
+
+        Show # 裂痕飾品(裂痕戒指|惡兆護身符|虛無護身符|悼亡護身符|日冕護身符|維生之戒|動力之戒|恆生之戒|憶念之戒|夢境之戒|抓取之戒)
+            BaseType "Breach Ring" "Portent Amulet" "Absent Amulet" "Lament Amulet" "Corona Amulet" "Vitalic Ring" "Kinetic Ring" "Biostatic Ring" "Mnemonic Ring" "Oneiric Ring" "Grasping Ring"
+            SetTextColor 128 0 128
+            SetBackgroundColor 255 218 136 202
+            SetBorderColor 128 0 128
+            SetFontSize 42
+            MinimapIcon 1 Purple UpsideDownHouse
+            PlayEffect Purple Temp
+            DisableDropSoundIfAlertSound
+
+        Show # 深淵戒指
+            BaseType "Breach Ring"
+            SetTextColor 147 169 59
+            SetBackgroundColor 59 67 26
+            SetBorderColor 147 169 59
+            SetFontSize 42
+            MinimapIcon 1 Green UpsideDownHouse
+            PlayEffect Green Temp
+            DisableDropSoundIfAlertSound
+
+        Show # 譫妄項鍊(扭曲項鍊|歪曲護身符)
+            Rarity <= Rare
+            BaseType "Twisted Amulet" "Distorted Amulet"
+            SetTextColor 48 48 48
+            SetBackgroundColor 194 194 194
+            SetBorderColor 139 181 255
+            SetFontSize 41
+            MinimapIcon 1 Grey UpsideDownHouse
+            PlayEffect Grey Temp
+            DisableDropSoundIfAlertSound
+
+        #end
+    #L2 5.5 有價基底
         Show # 高等有價基底(普通) [82+]權杖(徵兆權杖|時序權杖)
             Rarity == Normal
             ItemLevel >= 82
@@ -2200,80 +2244,88 @@
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # 高等有價基底(普通) [82+]項鍊(所有)
+        Show # 高等有價基底(普通) [82+]項鍊(琥珀護身符|翠玉護身符|海玉護身符|恆星項鍊|日耀項鍊|珠光項鍊|帝金護身符)
             Rarity == Normal
             ItemLevel >= 82
             Class == "Amulets"
+            BaseType == "Amber Amulet" "Jade Amulet" "Lapis Amulet" "Stellar Amulet" "Solar Amulet" "Pearlescent Amulet" "Gold Amulet"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 0 0
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
-        Show # 有價基底(普通) [75+]項鍊(所有)
+        Show # %H1 有價基底(普通) [75+]項鍊(琥珀護身符|翠玉護身符|海玉護身符|恆星項鍊|日耀項鍊|珠光項鍊|帝金護身符)
             Rarity == Normal
             ItemLevel >= 75
             Class == "Amulets"
+            BaseType == "Amber Amulet" "Jade Amulet" "Lapis Amulet" "Stellar Amulet" "Solar Amulet" "Pearlescent Amulet" "Gold Amulet"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 255 255
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # 有價基底(魔法) [Tier3+]項鍊(所有)
+        Show # 有價基底(魔法) [Tier3+]項鍊(琥珀護身符|翠玉護身符|海玉護身符|恆星項鍊|日耀項鍊|珠光項鍊|帝金護身符)
             Rarity == Magic
             UnidentifiedItemTier >= 3
             Class == "Amulets"
+            BaseType == "Amber Amulet" "Jade Amulet" "Lapis Amulet" "Stellar Amulet" "Solar Amulet" "Pearlescent Amulet" "Gold Amulet"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 49 94 255
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # 有價基底(稀有) [Tier3+]項鍊(所有)
+        Show # 有價基底(稀有) [Tier3+]項鍊(琥珀護身符|翠玉護身符|海玉護身符|恆星項鍊|日耀項鍊|珠光項鍊|帝金護身符)
             Rarity == Rare
             UnidentifiedItemTier >= 3
             Class == "Amulets"
+            BaseType == "Amber Amulet" "Jade Amulet" "Lapis Amulet" "Stellar Amulet" "Solar Amulet" "Pearlescent Amulet" "Gold Amulet"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 254 224 85
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # 高等有價基底(普通) [82+]戒指(所有)
+        Show # 高等有價基底(普通) [82+]戒指(紅玉戒指|黃玉戒指|藍玉戒指|紫晶戒指|三相戒指|潛能之戒|金光戒指)
             Rarity == Normal
             ItemLevel >= 82
             Class == "Rings"
+            BaseType == "Ruby Ring" "Topaz Ring" "Sapphire Ring" "Amethyst Ring" "Prismatic Ring" "Unset Ring" "Gold Ring"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 0 0
             SetFontSize 45
             DisableDropSoundIfAlertSound
 
-        Show # 有價基底(普通) [75+]戒指(所有)
+        Show # %H1 有價基底(普通) [75+]戒指(紅玉戒指|黃玉戒指|藍玉戒指|紫晶戒指|三相戒指|潛能之戒|金光戒指)
             Rarity == Normal
             ItemLevel >= 75
             Class == "Rings"
+            BaseType == "Ruby Ring" "Topaz Ring" "Sapphire Ring" "Amethyst Ring" "Prismatic Ring" "Unset Ring" "Gold Ring"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 255 255 255
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # 有價基底(魔法) [Tier3+]戒指(所有)
+        Show # 有價基底(魔法) [Tier3+]戒指(紅玉戒指|黃玉戒指|藍玉戒指|紫晶戒指|三相戒指|潛能之戒|金光戒指)
             Rarity == Magic
             UnidentifiedItemTier >= 3
             Class == "Rings"
+            BaseType == "Ruby Ring" "Topaz Ring" "Sapphire Ring" "Amethyst Ring" "Prismatic Ring" "Unset Ring" "Gold Ring"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 49 94 255
             SetFontSize 41
             DisableDropSoundIfAlertSound
 
-        Show # 有價基底(稀有) [Tier3+]戒指(所有)
+        Show # 有價基底(稀有) [Tier3+]戒指(紅玉戒指|黃玉戒指|藍玉戒指|紫晶戒指|三相戒指|潛能之戒|金光戒指)
             Rarity == Rare
             UnidentifiedItemTier >= 3
             Class == "Rings"
+            BaseType == "Ruby Ring" "Topaz Ring" "Sapphire Ring" "Amethyst Ring" "Prismatic Ring" "Unset Ring" "Gold Ring"
             SetTextColor 30 30 30
             SetBackgroundColor 184 218 242
             SetBorderColor 254 224 85
@@ -2433,89 +2485,12 @@
             DisableDropSoundIfAlertSound
 
         #end
-    #L2 5.4 限定基底
-        Show # 破裂迷湖飾品
-            Rarity <= Rare
-            BaseType "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet"
-            SetTextColor 255 255 255 255
-            SetBackgroundColor 0 74 192 120
-            SetBorderColor 255 200 0
-            SetFontSize 41
-            MinimapIcon 1 Purple UpsideDownHouse
-            PlayEffect Purple Temp
-            DisableDropSoundIfAlertSound
-
-        Show # 裂痕飾品(裂痕戒指|惡兆護身符|虛無護身符|悼亡護身符|日冕護身符|維生之戒|動力之戒|恆生之戒|憶念之戒|夢境之戒|抓取之戒)
-            BaseType "Breach Ring" "Portent Amulet" "Absent Amulet" "Lament Amulet" "Corona Amulet" "Vitalic Ring" "Kinetic Ring" "Biostatic Ring" "Mnemonic Ring" "Oneiric Ring" "Grasping Ring"
-            SetTextColor 128 0 128
-            SetBackgroundColor 255 218 136 202
-            SetBorderColor 128 0 128
-            SetFontSize 42
-            MinimapIcon 1 Purple UpsideDownHouse
-            PlayEffect Purple Temp
-            DisableDropSoundIfAlertSound
-
-        Show # 深淵戒指
-            BaseType "Breach Ring"
-            SetTextColor 147 169 59
-            SetBackgroundColor 59 67 26
-            SetBorderColor 147 169 59
-            SetFontSize 42
-            MinimapIcon 1 Green UpsideDownHouse
-            PlayEffect Green Temp
-            DisableDropSoundIfAlertSound
-
-        Show # 譫妄項鍊(扭曲項鍊|歪曲護身符)
-            Rarity <= Rare
-            BaseType "Twisted Amulet" "Distorted Amulet"
-            SetTextColor 48 48 48
-            SetBackgroundColor 194 194 194
-            SetBorderColor 139 181 255
-            SetFontSize 41
-            MinimapIcon 1 Grey UpsideDownHouse
-            PlayEffect Grey Temp
-            DisableDropSoundIfAlertSound
-
-        #end
     #L2 5.6 高等飾品
-        Show # %H2 項鍊基底 日耀項鍊
-            Rarity <= Rare
-            BaseType "Solar Amulet"
-            ItemLevel >= 81
-            SetBackgroundColor 50 50 50
-            SetBorderColor 200 200 210
-            SetFontSize 39
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 戒指基底 紫晶戒指|珍珠戒指|潛能之戒
-            Rarity <= Rare
-            BaseType "Amethyst Ring" "Pearl Ring" "Unset Ring"
-            ItemLevel >= 81
-            SetBackgroundColor 50 50 50
-            SetBorderColor 200 200 210
-            SetFontSize 39
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 腰帶基底 金羽腰帶|精良腰帶|實用腰帶
-            Rarity <= Rare
-            BaseType "Golden Obi" "Fine Belt" "Utility Belt"
-            ItemLevel >= 81
-            SetBackgroundColor 50 50 50
-            SetBorderColor 200 200 210
-            SetFontSize 39
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 稀有護身符
-            Rarity == Rare
-            ItemLevel >= 81
-            Class "Amulets"
-            DisableDropSoundIfAlertSound
-
-        #end
-    #L2 5.7 飾品
         Show # %H1 項鍊基底 日耀項鍊
             Rarity <= Rare
             BaseType "Solar Amulet"
+            ItemLevel >= 81
+            SetBackgroundColor 50 50 50
             SetBorderColor 200 200 210
             SetFontSize 39
             DisableDropSoundIfAlertSound
@@ -2523,6 +2498,8 @@
         Show # %H1 戒指基底 紫晶戒指|珍珠戒指|潛能之戒
             Rarity <= Rare
             BaseType "Amethyst Ring" "Pearl Ring" "Unset Ring"
+            ItemLevel >= 81
+            SetBackgroundColor 50 50 50
             SetBorderColor 200 200 210
             SetFontSize 39
             DisableDropSoundIfAlertSound
@@ -2530,18 +2507,49 @@
         Show # %H1 腰帶基底 金羽腰帶|精良腰帶|實用腰帶
             Rarity <= Rare
             BaseType "Golden Obi" "Fine Belt" "Utility Belt"
+            ItemLevel >= 81
+            SetBackgroundColor 50 50 50
             SetBorderColor 200 200 210
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
         Show # %H1 稀有護身符
             Rarity == Rare
+            ItemLevel >= 81
+            Class "Amulets"
+            DisableDropSoundIfAlertSound
+
+        #end
+    #L2 5.7 飾品
+        Show # %H0 項鍊基底 日耀項鍊
+            Rarity <= Rare
+            BaseType "Solar Amulet"
+            SetBorderColor 200 200 210
+            SetFontSize 39
+            DisableDropSoundIfAlertSound
+
+        Show # %H0 戒指基底 紫晶戒指|珍珠戒指|潛能之戒
+            Rarity <= Rare
+            BaseType "Amethyst Ring" "Pearl Ring" "Unset Ring"
+            SetBorderColor 200 200 210
+            SetFontSize 39
+            DisableDropSoundIfAlertSound
+
+        Show # %H0 腰帶基底 金羽腰帶|精良腰帶|實用腰帶
+            Rarity <= Rare
+            BaseType "Golden Obi" "Fine Belt" "Utility Belt"
+            SetBorderColor 200 200 210
+            SetFontSize 39
+            DisableDropSoundIfAlertSound
+
+        Show # %H0 稀有護身符
+            Rarity == Rare
             Class "Amulets"
             DisableDropSoundIfAlertSound
 
         #end
     #L2 5.8 高等特殊基底
-        Show # %H2 高等特殊敏智基底
+        Show # %H1 高等特殊敏智基底
             Rarity <= Rare
             BaseType "Austere Garb" "Falconer's Jacket" "Rambler Jacket"
             ItemLevel >= 82
@@ -2550,7 +2558,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等特殊力智基底
+        Show # %H1 高等特殊力智基底
             Rarity <= Rare
             BaseType "Seastorm Mantle" "Death Mantle" "Conjurer Mantle"
             ItemLevel >= 82
@@ -2559,7 +2567,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等特殊力敏基底
+        Show # %H1 高等特殊力敏基底
             Rarity <= Rare
             BaseType "Thane Mail" "Dastard Armour"
             ItemLevel >= 82
@@ -2568,7 +2576,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等特殊智慧基底
+        Show # %H1 高等特殊智慧基底
             Rarity <= Rare
             BaseType "Feathered Raiment" "Sacramental Robe" "Flowing Raiment"
             ItemLevel >= 82
@@ -2577,7 +2585,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等特殊敏捷基底
+        Show # %H1 高等特殊敏捷基底
             Rarity <= Rare
             BaseType "Corsair Coat" "Wyrmscale Coat" "Swiftstalker Coat"
             ItemLevel >= 82
@@ -2586,7 +2594,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等特殊力量基底
+        Show # %H1 高等特殊力量基底
             Rarity <= Rare
             BaseType "Warlord Cuirass" "Utzaal Cuirass" "Ornate Plate"
             ItemLevel >= 82
@@ -2597,7 +2605,7 @@
 
         #end
     #L2 5.9 高等高級基底
-        Show # %H2 高等高級敏智基底
+        Show # %H1 高等高級敏智基底
             Rarity <= Rare
             BaseType "Secured Wraps" "Daggerfoot Shoes" "Sleek Jacket" "Grinning Mask"
             ItemLevel >= 82
@@ -2606,7 +2614,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等高級力智基底
+        Show # %H1 高等高級力智基底
             Rarity <= Rare
             BaseType "Adherent Cuffs" "Cryptic Leggings" "Wolfskin Mantle" "Cryptic Crown"
             ItemLevel >= 82
@@ -2615,7 +2623,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等高級力敏基底
+        Show # %H1 高等高級力敏基底
             Rarity <= Rare
             BaseType "Blacksteel Gauntlets" "Blacksteel Sabatons" "Death Mail" "Gladiatorial Helm"
             ItemLevel >= 82
@@ -2624,7 +2632,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等高級智慧基底
+        Show # %H1 高等高級智慧基底
             Rarity <= Rare
             BaseType "Sirenscale Gloves" "Sekhema Sandals" "Vile Robe" "Ancestral Tiara"
             ItemLevel >= 82
@@ -2633,7 +2641,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等高級敏捷基底
+        Show # %H1 高等高級敏捷基底
             Rarity <= Rare
             BaseType "Polished Bracers" "Drakeskin Boots" "Tasalian Greaves" "Slipstrike Vest" "Freebooter Cap"
             ItemLevel >= 82
@@ -2642,7 +2650,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 高等高級力量基底
+        Show # %H1 高等高級力量基底
             Rarity <= Rare
             BaseType "Massive Mitts" "Soldier Cuirass" "Imperial Greathelm"
             ItemLevel >= 82
@@ -2653,42 +2661,42 @@
 
         #end
     #L2 5.10 特殊基底
-        Show # %H1 特殊敏智基底
+        Show # %H0 特殊敏智基底
             Rarity <= Rare
             BaseType "Austere Garb" "Falconer's Jacket" "Rambler Jacket"
             SetBorderColor 0 155 155 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 特殊力智基底
+        Show # %H0 特殊力智基底
             Rarity <= Rare
             BaseType "Seastorm Mantle" "Death Mantle" "Conjurer Mantle"
             SetBorderColor 155 0 155 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 特殊力敏基底
+        Show # %H0 特殊力敏基底
             Rarity <= Rare
             BaseType "Thane Mail" "Dastard Armour"
             SetBorderColor 155 155 0 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 特殊智慧基底
+        Show # %H0 特殊智慧基底
             Rarity <= Rare
             BaseType "Feathered Raiment" "Sacramental Robe" "Flowing Raiment"
             SetBorderColor 27 103 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 特殊敏捷基底
+        Show # %H0 特殊敏捷基底
             Rarity <= Rare
             BaseType "Corsair Coat" "Wyrmscale Coat" "Swiftstalker Coat"
             SetBorderColor 55 143 8
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 特殊力量基底
+        Show # %H0 特殊力量基底
             Rarity <= Rare
             BaseType "Warlord Cuirass" "Utzaal Cuirass" "Ornate Plate"
             SetBorderColor 243 91 50
@@ -2697,42 +2705,42 @@
 
         #end
     #L2 5.11 高級基底
-        Show # %H1 高級敏智基底
+        Show # %H0 高級敏智基底
             Rarity <= Rare
             BaseType "Secured Wraps" "Daggerfoot Shoes" "Sleek Jacket" "Grinning Mask"
             SetBorderColor 0 155 155 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 高級力智基底
+        Show # %H0 高級力智基底
             Rarity <= Rare
             BaseType "Adherent Cuffs" "Cryptic Leggings" "Wolfskin Mantle" "Cryptic Crown"
             SetBorderColor 155 0 155 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 高級力敏基底
+        Show # %H0 高級力敏基底
             Rarity <= Rare
             BaseType "Blacksteel Gauntlets" "Blacksteel Sabatons" "Death Mail" "Gladiatorial Helm"
             SetBorderColor 155 155 0 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 高級智慧基底
+        Show # %H0 高級智慧基底
             Rarity <= Rare
             BaseType "Sirenscale Gloves" "Sekhema Sandals" "Vile Robe" "Ancestral Tiara"
             SetBorderColor 27 103 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 高級敏捷基底
+        Show # %H0 高級敏捷基底
             Rarity <= Rare
             BaseType "Polished Bracers" "Drakeskin Boots" "Tasalian Greaves" "Slipstrike Vest" "Freebooter Cap"
             SetBorderColor 55 143 8
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 高級力量基底
+        Show # %H0 高級力量基底
             Rarity <= Rare
             BaseType "Massive Mitts" "Soldier Cuirass" "Imperial Greathelm"
             SetBorderColor 243 91 50
@@ -2785,7 +2793,7 @@
 
         #end
     #L2 5.13 高等副手基底
-        Show # %H2 高階金裝(輕盾) 遠古輕盾|沙漠輕盾
+        Show # %H1 高階金裝(輕盾) 遠古輕盾|沙漠輕盾
             Rarity <= Rare
             BaseType "Ancient Buckler" "Desert Buckler"
             ItemLevel >= 82
@@ -2794,7 +2802,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理箭袋基底 灌注箭袋|內臟箭袋
+        Show # %H1 物理箭袋基底 灌注箭袋|內臟箭袋
             Rarity <= Rare
             BaseType "Primed Quiver" "Visceral Quiver"
             ItemLevel >= 82
@@ -2803,7 +2811,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌智力基底 神聖法器|塔薩里安法器
+        Show # %H1 盾牌智力基底 神聖法器|塔薩里安法器
             Rarity <= Rare
             BaseType "Sacred Focus" "Tasalian Focus"
             ItemLevel >= 82
@@ -2812,7 +2820,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌力量基底 瓦爾塔盾|塔赫亞塔盾
+        Show # %H1 盾牌力量基底 瓦爾塔盾|塔赫亞塔盾
             Rarity <= Rare
             BaseType "Vaal Tower Shield" "Tawhoan Tower Shield"
             ItemLevel >= 82
@@ -2821,7 +2829,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌力智基底 瓦爾紋章盾|烏鋼紋章盾
+        Show # %H1 盾牌力智基底 瓦爾紋章盾|烏鋼紋章盾
             Rarity <= Rare
             BaseType "Vaal Crest Shield" "Blacksteel Crest Shield"
             ItemLevel >= 82
@@ -2830,7 +2838,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌力敏基底 翱翔圓盾|耀金圓盾
+        Show # %H1 盾牌力敏基底 翱翔圓盾|耀金圓盾
             Rarity <= Rare
             BaseType "Soaring Targe" "Golden Targe"
             ItemLevel >= 82
@@ -2841,42 +2849,42 @@
 
         #end
     #L2 5.14 副手基底
-        Show # %H1 高階金裝(輕盾) 遠古輕盾|沙漠輕盾
+        Show # %H0 高階金裝(輕盾) 遠古輕盾|沙漠輕盾
             Rarity <= Rare
             BaseType "Ancient Buckler" "Desert Buckler"
             SetBorderColor 55 143 8
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 物理箭袋基底 灌注箭袋|內臟箭袋
+        Show # %H0 物理箭袋基底 灌注箭袋|內臟箭袋
             Rarity <= Rare
             BaseType "Primed Quiver" "Visceral Quiver"
             SetBorderColor 55 143 8
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌智力基底 神聖法器|塔薩里安法器
+        Show # %H0 盾牌智力基底 神聖法器|塔薩里安法器
             Rarity <= Rare
             BaseType "Sacred Focus" "Tasalian Focus"
             SetBorderColor 27 103 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌力量基底 瓦爾塔盾|塔赫亞塔盾
+        Show # %H0 盾牌力量基底 瓦爾塔盾|塔赫亞塔盾
             Rarity <= Rare
             BaseType "Vaal Tower Shield" "Tawhoan Tower Shield"
             SetBorderColor 243 91 50
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌力智基底 瓦爾紋章盾|烏鋼紋章盾
+        Show # %H0 盾牌力智基底 瓦爾紋章盾|烏鋼紋章盾
             Rarity <= Rare
             BaseType "Vaal Crest Shield" "Blacksteel Crest Shield"
             SetBorderColor 160 90 180
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌力敏基底 翱翔圓盾|耀金圓盾
+        Show # %H0 盾牌力敏基底 翱翔圓盾|耀金圓盾
             Rarity <= Rare
             BaseType "Soaring Targe" "Golden Targe"
             SetBorderColor 180 140 40
@@ -2885,7 +2893,7 @@
 
         #end
     #L2 5.15 高等武器基底
-        Show # %H2 魔符基底 翠玉魔符|天雷魔符|荒林魔符|聖賢魔符|統領魔符|真菌魔符|銳爪魔符|燼木魔符|尖錐魔符
+        Show # %H1 魔符基底 翠玉魔符|天雷魔符|荒林魔符|聖賢魔符|統領魔符|真菌魔符|銳爪魔符|燼木魔符|尖錐魔符
             Rarity <= Rare
             BaseType "Jade Talisman" "Thunder Talisman" "Wildwood Talisman" "Maji Talisman" "Alpha Talisman" "Fungal Talisman" "Fang Talisman" "Ashbark Talisman" "Spiny Talisman"
             ItemLevel >= 82
@@ -2894,7 +2902,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 權杖基底 雜響權杖|徵兆權杖|暴怒權杖
+        Show # %H1 權杖基底 雜響權杖|徵兆權杖|暴怒權杖
             Rarity <= Rare
             BaseType "Rattling Sceptre" "Omen Sceptre" "Wrath Sceptre"
             ItemLevel >= 82
@@ -2903,7 +2911,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 法杖基底 調和法杖|虹吸法杖|電能法杖|單挑法杖
+        Show # %H1 法杖基底 調和法杖|虹吸法杖|電能法杖|單挑法杖
             Rarity <= Rare
             BaseType "Attuned Wand" "Siphoning Wand" "Galvanic Wand" "Dueling Wand"
             ItemLevel >= 81
@@ -2912,7 +2920,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 長杖基底 鳴響長杖|死神長杖|咆哮長杖|牧師長杖|麻木長杖
+        Show # %H1 長杖基底 鳴響長杖|死神長杖|咆哮長杖|牧師長杖|麻木長杖
             Rarity <= Rare
             BaseType "Chiming Staff" "Reaping Staff" "Roaring Staff" "Sanctified Staff" "Paralysing Staff"
             ItemLevel >= 81
@@ -2921,7 +2929,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理單手錘基底 強化之錘|鬥爭鎬|熔火之錘|艾古亞棍棒
+        Show # %H1 物理單手錘基底 強化之錘|鬥爭鎬|熔火之錘|艾古亞棍棒
             Rarity <= Rare
             BaseType "Fortified Hammer" "Strife Pick" "Molten Hammer" "Akoyan Club"
             ItemLevel >= 81
@@ -2930,7 +2938,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理雙手錘基底 毀滅重錘|盲信巨錘|鐵木巨錘|塔赫亞巨棍棒
+        Show # %H1 物理雙手錘基底 毀滅重錘|盲信巨錘|鐵木巨錘|塔赫亞巨棍棒
             Rarity <= Rare
             BaseType "Ruination Maul" "Fanatic Greathammer" "Ironwood Greathammer" "Tawhoan Greatclub"
             ItemLevel >= 81
@@ -2939,7 +2947,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 長鋒基底 海玻璃長鋒|潛獵長鋒|翱翔長鋒|宏偉長鋒|尖刺長鋒|艾古亞長矛
+        Show # %H1 長鋒基底 海玻璃長鋒|潛獵長鋒|翱翔長鋒|宏偉長鋒|尖刺長鋒|艾古亞長矛
             Rarity <= Rare
             BaseType "Seaglass Spear" "Stalking Spear" "Flying Spear" "Grand Spear" "Spiked Spear" "Akoyan Spear"
             ItemLevel >= 81
@@ -2947,7 +2955,7 @@
             SetBorderColor 55 143 8
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理弓基底 毀滅者之弓
+        Show # %H1 物理弓基底 毀滅者之弓
             Rarity <= Rare
             BaseType "Obliterator Bow"
             ItemLevel >= 82
@@ -2956,7 +2964,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 元素弓基底 雙子之弓
+        Show # %H1 元素弓基底 雙子之弓
             Rarity <= Rare
             BaseType "Gemini Bow"
             ItemLevel >= 81
@@ -2965,7 +2973,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理/元素十字弓基底 攻城十字弓|雙子十字弓|蒼涼十字弓|優雅十字弓
+        Show # %H1 物理/元素十字弓基底 攻城十字弓|雙子十字弓|蒼涼十字弓|優雅十字弓
             Rarity <= Rare
             BaseType "Siege Crossbow" "Gemini Crossbow" "Desolate Crossbow" "Elegant Crossbow"
             ItemLevel >= 81
@@ -2974,7 +2982,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 單手劍基底 時空之刃|彎刀|梅瑟劍|帝國之劍|熔火短劍|黑暗劍
+        Show # %H1 單手劍基底 時空之刃|彎刀|梅瑟劍|帝國之劍|熔火短劍|黑暗劍
             Rarity <= Rare
             BaseType "Temporal Blade" "Machete" "Messer" "Imperial Sword" "Molten Shortsword" "Dark Blade"
             ItemLevel >= 81
@@ -2983,7 +2991,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 雙手劍基底 原始大劍|宏偉巨劍|神聖長劍|平衡長劍|暴君重劍
+        Show # %H1 雙手劍基底 原始大劍|宏偉巨劍|神聖長劍|平衡長劍|暴君重劍
             Rarity <= Rare
             BaseType "Primordial Blade" "Greatsword" "Holy Longsword" "Balanced Longsword" "Tyrant Blade"
             ItemLevel >= 81
@@ -2992,7 +3000,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 匕首基底 五指短劍|砥鋒匕首|羽翼匕首|風暴匕首|靈體曲刃
+        Show # %H1 匕首基底 五指短劍|砥鋒匕首|羽翼匕首|風暴匕首|靈體曲刃
             Rarity <= Rare
             BaseType "Cinquedea" "Honed Dagger" "Winged Dagger" "Storm Dagger" "Spectral Kris"
             ItemLevel >= 81
@@ -3001,7 +3009,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 陷阱基底 精製陷阱
+        Show # %H1 陷阱基底 精製陷阱
             Rarity <= Rare
             BaseType "Refined Trap"
             ItemLevel >= 81
@@ -3012,62 +3020,62 @@
 
         #end
     #L2 5.16 武器基底
-        Show # %H1 魔符基底 翠玉魔符|天雷魔符|荒林魔符|聖賢魔符|統領魔符|真菌魔符|銳爪魔符|燼木魔符|尖錐魔符
+        Show # %H0 魔符基底 翠玉魔符|天雷魔符|荒林魔符|聖賢魔符|統領魔符|真菌魔符|銳爪魔符|燼木魔符|尖錐魔符
             Rarity <= Rare
             BaseType "Jade Talisman" "Thunder Talisman" "Wildwood Talisman" "Maji Talisman" "Alpha Talisman" "Fungal Talisman" "Fang Talisman" "Ashbark Talisman" "Spiny Talisman"
             SetBorderColor 160 90 180
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 權杖基底 雜響權杖|徵兆權杖|暴怒權杖
+        Show # %H0 權杖基底 雜響權杖|徵兆權杖|暴怒權杖
             Rarity <= Rare
             BaseType "Rattling Sceptre" "Omen Sceptre" "Wrath Sceptre"
             SetBorderColor 160 90 180
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 法杖基底 調和法杖|虹吸法杖|電能法杖|單挑法杖
+        Show # %H0 法杖基底 調和法杖|虹吸法杖|電能法杖|單挑法杖
             Rarity <= Rare
             BaseType "Attuned Wand" "Siphoning Wand" "Galvanic Wand" "Dueling Wand"
             SetBorderColor 27 103 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 長杖基底 鳴響長杖|死神長杖|咆哮長杖|牧師長杖|麻木長杖
+        Show # %H0 長杖基底 鳴響長杖|死神長杖|咆哮長杖|牧師長杖|麻木長杖
             Rarity <= Rare
             BaseType "Chiming Staff" "Reaping Staff" "Roaring Staff" "Sanctified Staff" "Paralysing Staff"
             SetBorderColor 27 103 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 物理單手錘基底 強化之錘|鬥爭鎬|熔火之錘|艾古亞棍棒
+        Show # %H0 物理單手錘基底 強化之錘|鬥爭鎬|熔火之錘|艾古亞棍棒
             Rarity <= Rare
             BaseType "Fortified Hammer" "Strife Pick" "Molten Hammer" "Akoyan Club"
             SetBorderColor 243 91 50
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 物理雙手錘基底 毀滅重錘|盲信巨錘|鐵木巨錘|塔赫亞巨棍棒
+        Show # %H0 物理雙手錘基底 毀滅重錘|盲信巨錘|鐵木巨錘|塔赫亞巨棍棒
             Rarity <= Rare
             BaseType "Ruination Maul" "Fanatic Greathammer" "Ironwood Greathammer" "Tawhoan Greatclub"
             SetBorderColor 243 91 50
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 長鋒基底 海玻璃長鋒|潛獵長鋒|翱翔長鋒|宏偉長鋒|尖刺長鋒|艾古亞長矛
+        Show # %H0 長鋒基底 海玻璃長鋒|潛獵長鋒|翱翔長鋒|宏偉長鋒|尖刺長鋒|艾古亞長矛
             Rarity <= Rare
             BaseType "Seaglass Spear" "Stalking Spear" "Flying Spear" "Grand Spear" "Spiked Spear" "Akoyan Spear"
             SetBorderColor 55 143 8
             DisableDropSoundIfAlertSound
 
-        Show # %H1 物理弓基底 雙子之弓|毀滅者之弓
+        Show # %H0 物理弓基底 雙子之弓|毀滅者之弓
             Rarity <= Rare
             BaseType "Gemini Bow" "Obliterator Bow"
             SetBorderColor 55 143 8
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 物理十字弓基底 攻城十字弓|雙子十字弓|蒼涼十字弓|優雅十字弓
+        Show # %H0 物理十字弓基底 攻城十字弓|雙子十字弓|蒼涼十字弓|優雅十字弓
 
             Rarity <= Rare
             BaseType "Siege Crossbow" "Gemini Crossbow" "Desolate Crossbow" "Elegant Crossbow"
@@ -3075,28 +3083,28 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 單手劍基底 時空之刃|彎刀|梅瑟劍|帝國之劍|熔火短劍|黑暗劍
+        Show # %H0 單手劍基底 時空之刃|彎刀|梅瑟劍|帝國之劍|熔火短劍|黑暗劍
             Rarity <= Rare
             BaseType "Temporal Blade" "Machete" "Messer" "Imperial Sword" "Molten Shortsword" "Dark Blade"
             SetBorderColor 180 140 40
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 雙手劍基底 原始大劍|宏偉巨劍|神聖長劍|平衡長劍|暴君重劍
+        Show # %H0 雙手劍基底 原始大劍|宏偉巨劍|神聖長劍|平衡長劍|暴君重劍
             Rarity <= Rare
             BaseType "Primordial Blade" "Greatsword" "Holy Longsword" "Balanced Longsword" "Tyrant Blade"
             SetBorderColor 180 140 40
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 匕首基底 五指短劍|砥鋒匕首|羽翼匕首|風暴匕首|靈體曲刃
+        Show # %H0 匕首基底 五指短劍|砥鋒匕首|羽翼匕首|風暴匕首|靈體曲刃
             Rarity <= Rare
             BaseType "Cinquedea" "Honed Dagger" "Winged Dagger" "Storm Dagger" "Spectral Kris"
             SetBorderColor 0 155 155 255
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 陷阱基底 精製陷阱
+        Show # %H0 陷阱基底 精製陷阱
             Rarity <= Rare
             BaseType "Refined Trap"
             SetBorderColor 0 155 155 255
