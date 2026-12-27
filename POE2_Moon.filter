@@ -234,9 +234,9 @@
     Show # 奧術蝕刻師
         Class "Stackable Currency"
         BaseType "Arcanist's Etcher"
-        SetTextColor 132 129 170
-        SetBackgroundColor 0 0 45
-        SetBorderColor 0 0 150
+        SetTextColor 170 158 129
+        SetBackgroundColor 57 54 45
+        SetBorderColor 158 112 0
         SetFontSize 45
         MinimapIcon 2 Grey Circle
         DisableDropSoundIfAlertSound
@@ -266,7 +266,7 @@
         PlayEffect Green Temp
         DisableDropSoundIfAlertSound
 
-    Show # %H1 低階工匠石
+    Show # %H0 低階工匠石
         Class "Stackable Currency"
         BaseType "Lesser Jeweller's Orb"
         SetTextColor 252 239 175
@@ -276,7 +276,7 @@
         PlayEffect Green Temp
         DisableDropSoundIfAlertSound
 
-    Show # %H2 高階工匠石
+    Show # %H1 高階工匠石
         Class "Stackable Currency"
         BaseType "Greater Jeweller's Orb"
         SetTextColor 252 239 175
@@ -370,10 +370,10 @@
         SetBackgroundColor 255 165 0
         SetBorderColor 150 0 0
         SetFontSize 43
-        PlayAlertSoundPositional ShAlchemy 300
-        CustomAlertSoundOptional "bubu\bubu-點金石.mp3" 300
-        CustomAlertSoundOptional "Diablo2\28.mp3" 200
-        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 300
+        PlayAlertSoundPositional ShAlchemy 100
+        CustomAlertSoundOptional "bubu\bubu-點金石.mp3" 100
+        CustomAlertSoundOptional "Diablo2\28.mp3" 100
+        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 100
         MinimapIcon 1 Yellow Diamond
         PlayEffect Yellow Temp
         DisableDropSoundIfAlertSound
@@ -423,7 +423,7 @@
         PlayEffect Orange
         DisableDropSoundIfAlertSound
 
-    Show # 富豪石
+    Show # %H1 富豪石
         Class "Stackable Currency"
         BaseType == "Regal Orb"
         SetTextColor 0 0 0
@@ -504,10 +504,10 @@
         SetBackgroundColor 37 54 112
         SetBorderColor 255 200 0
         SetFontSize 43
-        PlayAlertSoundPositional ShExalted 150
-        CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 150
-        CustomAlertSoundOptional "Diablo2\27.mp3" 150
-        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 150
+        PlayAlertSoundPositional ShExalted 100
+        CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 100
+        CustomAlertSoundOptional "Diablo2\27.mp3" 100
+        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 100
         MinimapIcon 2 Orange Diamond
         PlayEffect Orange
         DisableDropSoundIfAlertSound
@@ -520,9 +520,9 @@
         SetBorderColor 255 200 0
         SetFontSize 45
         PlayAlertSoundPositional ShExalted 300
-        CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 300
-        CustomAlertSoundOptional "Diablo2\27.mp3" 300
-        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 300
+        CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
+        CustomAlertSoundOptional "Diablo2\26.mp3" 300
+        CustomAlertSoundOptional "Lelouch\Lelouch-夏陸陸.mp3" 300
         MinimapIcon 1 Orange Diamond
         PlayEffect Orange
         DisableDropSoundIfAlertSound
@@ -1480,7 +1480,7 @@
         PlayEffect Purple Temp
         DisableDropSoundIfAlertSound
 
-    Show # %H2 最後通牒雕刻
+    Show # %H1 最後通牒雕刻
         BaseType "Inscribed Ultimatum"
         SetTextColor 210 0 0
         SetBackgroundColor 0 0 0 255
@@ -1833,9 +1833,9 @@
             PlayEffect Orange
             DisableDropSoundIfAlertSound
 
-        Show # 稀有傳奇基底 藍玉戒指(夢語之痕)|恆星項鍊(均衡之符)|終極生命藥劑(奧爾羅斯的決心)|終極魔力藥劑(融解漩渦)|戒指(卡蘭德之觸)|隱秘裹手(智行之手)
+        Show # 稀有傳奇基底 恆星項鍊(均衡之符)|戒指(卡蘭德之觸)|吸血長劍(艾格納)|毒蛇便帽(限制之令)|奢華之冠(受祈聖君)|巨型重錘(信仰之錘)|指揮官劍(仁)|紋刻護腕(驚懼飛掠)|分層鎖甲(殞落之形)|灌注箭袋(卡迪羅的詭計)
             Rarity == Unique
-            BaseType == "Sapphire Ring" "Stellar Amulet" "Ultimate Life Flask" "Ultimate Mana Flask" "Ring" "Furtive Wraps"
+            BaseType == "Stellar Amulet" "Ring" "Vampiric Longsword" "Viper Cap" "Lavish Crown" "Giant Maul" "Commander Sword" "Engraved Bracers" "Lamellar Mail" "Primed Quiver"
             SetTextColor 175 96 37
             SetBackgroundColor 82 18 18 255
             SetBorderColor 255 168 0 255
@@ -1934,13 +1934,30 @@
 
         #end
     #L2 5.3 罕見基底
-        Show # 三孔 巨型重槌[信仰之錘]
+        Show # 兩孔 奢華之冠(受祈聖君)
             Corrupted False
             Rarity == Normal
-            BaseType == "Giant Maul"
+            BaseType == "Lavish Crown"
+            Sockets == 2
+            SetTextColor 255 255 255
+            SetBackgroundColor 255 114 0 200
+            SetBorderColor 255 114 0
+            SetFontSize 45
+            MinimapIcon 0 Orange UpsideDownHouse
+            PlayEffect Orange
+            PlayAlertSoundPositional 9 300
+            CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
+            CustomAlertSoundOptional "Diablo2\26.mp3" 300
+            CustomAlertSoundOptional "Lelouch\Lelouch-夏陸陸_All Hail Britannia4.mp3" 300
+            DisableDropSoundIfAlertSound
+
+        Show # 三孔 巨型重槌[信仰之錘]|吸血長劍(艾格納)
+            Corrupted False
+            Rarity == Normal
+            BaseType == "Giant Maul" "Vampiric Longsword"
             Sockets == 3
-            SetTextColor 0 0 0 220
-            SetBackgroundColor 255 221 100
+            SetTextColor 255 255 255
+            SetBackgroundColor 255 114 0 200
             SetBorderColor 255 114 0
             SetFontSize 45
             MinimapIcon 0 Orange UpsideDownHouse
@@ -2001,30 +2018,412 @@
             PlayEffect Yellow Temp
             DisableDropSoundIfAlertSound
 
-        Show # 點機會石基底(重革腰帶[獵首]|實用腰帶[魔血]|巨型重槌[信仰之錘])
+        Show # 點機會石基底 重革腰帶(獵首)|實用腰帶(魔血)|巨型重槌(信仰之錘)|吸血長劍(艾格納)|奢華之冠(受祈聖君)
             Corrupted False
             Rarity == Normal
-            BaseType == "Heavy Belt" "Utility Belt" "Giant Maul"
-            SetTextColor 255 255 255 220
+            BaseType == "Heavy Belt" "Utility Belt" "Giant Maul" "Vampiric Longsword" "Lavish Crown"
+            SetTextColor 0 0 0
             SetBackgroundColor 255 114 0 200
             SetBorderColor 255 114 0
             SetFontSize 40
+            PlayAlertSoundPositional ShGeneral 300
+            CustomAlertSoundOptional "bubu\bubu-加油.mp3" 200
+            CustomAlertSoundOptional "Diablo2\28.mp3" 200
+            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_事嗎.mp3" 300
             DisableDropSoundIfAlertSound
 
-        Show # 高階級金裝
-            Class "Claws" "Daggers" "Wands" "One Hand Swords" "One Hand Axes" "One Hand Maces" "Sceptres" "Spears" "Flails" "Bows" "Staves" "Two Hand Swords" "Two Hand Axes" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Quivers" "Tower Shields" "Targes" "Crest Shields" "Foci" "Gloves" "Boots" "Body Armours" "Helmets" "Buckler" "Amulets" "Rings" "Belts" "Talisman"
+        #end
+    #L2 5.4 有價基底
+        Show # 高等有價基底(普通) [82+]權杖(徵兆權杖|時序權杖)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Sceptres"
+            BaseType == "Omen Sceptre" "Chronal Sceptre"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [78+]權杖(徵兆權杖|時序權杖)
+            Rarity == Normal
+            ItemLevel >= 78
+            Class == "Sceptres"
+            BaseType == "Omen Sceptre" "Chronal Sceptre"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]權杖(徵兆權杖|時序權杖)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Sceptres"
+            BaseType == "Omen Sceptre" "Chronal Sceptre"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]權杖(徵兆權杖|時序權杖)
             Rarity == Rare
-            UnidentifiedItemTier >= 4
-            SetTextColor 237 201 128
+            UnidentifiedItemTier >= 3
+            Class == "Sceptres"
+            BaseType == "Omen Sceptre" "Chronal Sceptre"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]法杖(所有)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Wands"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [75+]法杖(所有)
+            Rarity == Normal
+            ItemLevel >= 75
+            Class == "Wands"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]法杖(所有)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Wands"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]法杖(所有)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "Wands"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]其他武器(指揮官劍|宏偉巨劍|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘)
+            Rarity == Normal
+            ItemLevel >= 82
+            BaseType == "Commander Sword" "Greatsword" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [81+]其他武器(指揮官劍|宏偉巨劍|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘)
+            Rarity == Normal
+            ItemLevel >= 81
+            BaseType == "Commander Sword" "Greatsword" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]其他武器(指揮官劍|宏偉巨劍|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            BaseType == "Commander Sword" "Greatsword" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]其他武器(指揮官劍|宏偉巨劍|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            BaseType == "Commander Sword" "Greatsword" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]單手錘(所有)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "One Hand Maces"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [81+]單手錘(所有)
+            Rarity == Normal
+            ItemLevel >= 81
+            Class == "One Hand Maces"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]單手錘(所有)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "One Hand Maces"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]單手錘(所有)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "One Hand Maces"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]項鍊(所有)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Amulets"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [75+]項鍊(所有)
+            Rarity == Normal
+            ItemLevel >= 75
+            Class == "Amulets"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]項鍊(所有)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Amulets"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]項鍊(所有)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "Amulets"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]戒指(所有)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Rings"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [75+]戒指(所有)
+            Rarity == Normal
+            ItemLevel >= 75
+            Class == "Rings"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]戒指(所有)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Rings"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]戒指(所有)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "Rings"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]胸甲(惡毒長袍|快速打擊背心|巫術師披肩)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Body Armours"
+            BaseType == "Vile Robe" "Slipstrike Vest" "Conjurer Mantle"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [80+]胸甲(惡毒長袍|快速打擊背心|巫術師披肩)
+            Rarity == Normal
+            ItemLevel >= 80
+            Class == "Body Armours"
+            BaseType == "Vile Robe" "Slipstrike Vest" "Conjurer Mantle"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]胸甲(惡毒長袍|快速打擊背心|巫術師披肩)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Body Armours"
+            BaseType == "Vile Robe" "Slipstrike Vest" "Conjurer Mantle"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]胸甲(惡毒長袍|快速打擊背心|巫術師披肩)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "Body Armours"
+            BaseType == "Vile Robe" "Slipstrike Vest" "Conjurer Mantle"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]盾牌(塔赫亞塔盾)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Tower Shields"
+            BaseType == "Tawhoan Tower Shield"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [75+]盾牌(塔赫亞塔盾)
+            Rarity == Normal
+            ItemLevel >= 75
+            Class == "Tower Shields"
+            BaseType == "Tawhoan Tower Shield"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]盾牌(塔赫亞塔盾)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Tower Shields"
+            BaseType == "Tawhoan Tower Shield"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]盾牌(塔赫亞塔盾)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "Tower Shields"
+            BaseType == "Tawhoan Tower Shield"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 高等有價基底(普通) [82+]腰帶(實用腰帶)
+            Rarity == Normal
+            ItemLevel >= 82
+            Class == "Belts"
+            BaseType == "Utility Belt"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(普通) [75+]腰帶(實用腰帶)
+            Rarity == Normal
+            ItemLevel >= 75
+            Class == "Belts"
+            BaseType == "Utility Belt"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 255 255 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(魔法) [Tier3+]腰帶(實用腰帶)
+            Rarity == Magic
+            UnidentifiedItemTier >= 3
+            Class == "Belts"
+            BaseType == "Utility Belt"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 49 94 255
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 有價基底(稀有) [Tier3+]腰帶(實用腰帶)
+            Rarity == Rare
+            UnidentifiedItemTier >= 3
+            Class == "Belts"
+            BaseType == "Utility Belt"
+            SetTextColor 30 30 30
+            SetBackgroundColor 184 218 242
+            SetBorderColor 254 224 85
+            SetFontSize 41
+            DisableDropSoundIfAlertSound
+
+        Show # 其他基底(魔法) [Tier5+]
+            Class "Claws" "Daggers" "Wands" "One Hand Swords" "One Hand Axes" "One Hand Maces" "Sceptres" "Spears" "Flails" "Bows" "Staves" "Two Hand Swords" "Two Hand Axes" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Quivers" "Tower Shields" "Targes" "Crest Shields" "Foci" "Gloves" "Boots" "Body Armours" "Helmets" "Buckler" "Amulets" "Rings" "Belts" "Talisman"
+            UnidentifiedItemTier >= 5
             SetBorderColor 255 255 0
             SetFontSize 42
             MinimapIcon 2 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
             DisableDropSoundIfAlertSound
 
-        Show # 高階級基底
+        Show # 其他基底(稀有) [Tier5+]
             Class "Claws" "Daggers" "Wands" "One Hand Swords" "One Hand Axes" "One Hand Maces" "Sceptres" "Spears" "Flails" "Bows" "Staves" "Two Hand Swords" "Two Hand Axes" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Quivers" "Tower Shields" "Targes" "Crest Shields" "Foci" "Gloves" "Boots" "Body Armours" "Helmets" "Buckler" "Amulets" "Rings" "Belts" "Talisman"
-            UnidentifiedItemTier >= 4
+            Rarity == Rare
+            UnidentifiedItemTier >= 5
+            SetTextColor 237 201 128
             SetBorderColor 255 255 0
             SetFontSize 42
             MinimapIcon 2 Yellow UpsideDownHouse
@@ -2073,66 +2472,6 @@
             SetFontSize 41
             MinimapIcon 1 Grey UpsideDownHouse
             PlayEffect Grey Temp
-            DisableDropSoundIfAlertSound
-
-        #end
-        
-    #L2 5.5 有價基底
-        Show # 高等有價基底 惡毒長袍 快速打擊背心
-            Rarity == Normal
-            ItemLevel >= 82
-            BaseType "Vile Robe" "Slipstrike Vest"
-            SetTextColor 30 30 30
-            SetBackgroundColor 184 218 242
-            SetBorderColor 255 0 0
-            SetFontSize 45
-            DisableDropSoundIfAlertSound
-
-        Show # 高等有價基底 單挑法杖|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
-            Rarity == Normal
-            ItemLevel >= 81
-            BaseType "Gemini Crossbow" "Dueling Wand" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
-            SetTextColor 30 30 30
-            SetBackgroundColor 184 218 242
-            SetBorderColor 255 0 0
-            SetFontSize 45
-            DisableDropSoundIfAlertSound
-
-        Show # 高等有價基底 單手槌
-            Rarity == Normal
-            ItemLevel >= 81
-            Class "One Hand Maces"
-            SetTextColor 30 30 30
-            SetBackgroundColor 184 218 242
-            SetBorderColor 255 0 0
-            SetFontSize 45
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
-            Rarity == Rare
-            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
-            SetTextColor 30 30 30
-            SetBackgroundColor 184 218 242
-            SetBorderColor 254 224 85
-            SetFontSize 41
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
-            Rarity == Magic
-            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
-            SetTextColor 30 30 30
-            SetBackgroundColor 184 218 242
-            SetBorderColor 49 94 255
-            SetFontSize 41
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 有價基底 雜響權杖|徵兆權杖|內臟箭袋|灌注箭袋|單挑法杖|金光戒指|瓦爾塔盾|塔赫亞塔盾|巫術師披肩|靈體曲刃|儀式匕首|神聖長劍|狂戰者之弓|戰弓|神聖重錘
-            Rarity == Normal
-            BaseType "Rattling Sceptre" "Omen Sceptre" "Visceral Quiver" "Primed Quiver" "Dueling Wand" "Gold Ring" "Vaal Tower Shield" "Tawhoan Tower Shield" "Conjurer Mantle" "Spectral Kris" "Ritual Dagger" "Holy Longsword" "Warmonger Bow" "Warbow" "Sacred Maul"
-            SetTextColor 30 30 30
-            SetBackgroundColor 184 218 242
-            SetBorderColor 255 255 255
-            SetFontSize 41
             DisableDropSoundIfAlertSound
 
         #end
@@ -2444,7 +2783,7 @@
 
         #end
     #L2 5.13 高等副手基底
-        Show # %H2 高階金裝(輕盾) 遠古輕盾|Desert Buckler
+        Show # %H2 高階金裝(輕盾) 遠古輕盾|沙漠輕盾
             Rarity <= Rare
             BaseType "Ancient Buckler" "Desert Buckler"
             ItemLevel >= 82
@@ -2471,7 +2810,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌力量基底 瓦爾塔盾|Tawhoan Tower Shield
+        Show # %H2 盾牌力量基底 瓦爾塔盾|塔赫亞塔盾
             Rarity <= Rare
             BaseType "Vaal Tower Shield" "Tawhoan Tower Shield"
             ItemLevel >= 82
@@ -2480,7 +2819,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌力智基底 瓦爾紋章盾|Blacksteel Crest Shield
+        Show # %H2 盾牌力智基底 瓦爾紋章盾|烏鋼紋章盾
             Rarity <= Rare
             BaseType "Vaal Crest Shield" "Blacksteel Crest Shield"
             ItemLevel >= 82
@@ -2489,7 +2828,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 盾牌力敏基底 翱翔圓盾|Golden Targe
+        Show # %H2 盾牌力敏基底 翱翔圓盾|耀金圓盾
             Rarity <= Rare
             BaseType "Soaring Targe" "Golden Targe"
             ItemLevel >= 82
@@ -2500,7 +2839,7 @@
 
         #end
     #L2 5.14 副手基底
-        Show # %H1 高階金裝(輕盾) 遠古輕盾|Desert Buckler
+        Show # %H1 高階金裝(輕盾) 遠古輕盾|沙漠輕盾
             Rarity <= Rare
             BaseType "Ancient Buckler" "Desert Buckler"
             SetBorderColor 55 143 8
@@ -2521,21 +2860,21 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌力量基底 瓦爾塔盾|Tawhoan Tower Shield
+        Show # %H1 盾牌力量基底 瓦爾塔盾|塔赫亞塔盾
             Rarity <= Rare
             BaseType "Vaal Tower Shield" "Tawhoan Tower Shield"
             SetBorderColor 243 91 50
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌力智基底 瓦爾紋章盾|Blacksteel Crest Shield
+        Show # %H1 盾牌力智基底 瓦爾紋章盾|烏鋼紋章盾
             Rarity <= Rare
             BaseType "Vaal Crest Shield" "Blacksteel Crest Shield"
             SetBorderColor 160 90 180
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H1 盾牌力敏基底 翱翔圓盾|Golden Targe
+        Show # %H1 盾牌力敏基底 翱翔圓盾|耀金圓盾
             Rarity <= Rare
             BaseType "Soaring Targe" "Golden Targe"
             SetBorderColor 180 140 40
@@ -2580,7 +2919,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理單手錘基底 強化之錘|鬥爭鎬|熔火之錘|Akoyan Club
+        Show # %H2 物理單手錘基底 強化之錘|鬥爭鎬|熔火之錘|艾古亞棍棒
             Rarity <= Rare
             BaseType "Fortified Hammer" "Strife Pick" "Molten Hammer" "Akoyan Club"
             ItemLevel >= 81
@@ -2589,7 +2928,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理雙手錘基底 毀滅重錘|盲信巨錘|鐵木巨錘|Tawhoan Greatclub
+        Show # %H2 物理雙手錘基底 毀滅重錘|盲信巨錘|鐵木巨錘|塔赫亞巨棍棒
             Rarity <= Rare
             BaseType "Ruination Maul" "Fanatic Greathammer" "Ironwood Greathammer" "Tawhoan Greatclub"
             ItemLevel >= 81
@@ -2598,7 +2937,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 長鋒基底 海玻璃長鋒|潛獵長鋒|翱翔長鋒|宏偉長鋒|尖刺長鋒|Akoyan Spear
+        Show # %H2 長鋒基底 海玻璃長鋒|潛獵長鋒|翱翔長鋒|宏偉長鋒|尖刺長鋒|艾古亞長矛
             Rarity <= Rare
             BaseType "Seaglass Spear" "Stalking Spear" "Flying Spear" "Grand Spear" "Spiked Spear" "Akoyan Spear"
             ItemLevel >= 81
@@ -2624,7 +2963,7 @@
             SetFontSize 39
             DisableDropSoundIfAlertSound
 
-        Show # %H2 物理/元素十字弓基底 攻城十字弓|雙子十字弓|蒼涼十字弓|Elegant Crossbow
+        Show # %H2 物理/元素十字弓基底 攻城十字弓|雙子十字弓|蒼涼十字弓|優雅十字弓
             Rarity <= Rare
             BaseType "Siege Crossbow" "Gemini Crossbow" "Desolate Crossbow" "Elegant Crossbow"
             ItemLevel >= 81
@@ -2888,7 +3227,7 @@
         AreaLevel >= 78
         Rarity <= Rare
         WaystoneTier >= 11
-        WaystoneTier <= 13
+        WaystoneTier <= 14
         Class "Waystones"
         SetTextColor 255 47 71
         SetBorderColor 74 0 160 200
