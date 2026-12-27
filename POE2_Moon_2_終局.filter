@@ -1943,8 +1943,8 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetBackgroundColor 255 114 0 200
             SetBorderColor 255 114 0
             SetFontSize 45
-            MinimapIcon 0 Orange UpsideDownHouse
-            PlayEffect Orange
+            MinimapIcon 0 White UpsideDownHouse
+            PlayEffect White
             PlayAlertSoundPositional 9 300
             CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
             CustomAlertSoundOptional "Diablo2\26.mp3" 300
@@ -1960,8 +1960,8 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetBackgroundColor 255 114 0 200
             SetBorderColor 255 114 0
             SetFontSize 45
-            MinimapIcon 0 Orange UpsideDownHouse
-            PlayEffect Orange
+            MinimapIcon 0 White UpsideDownHouse
+            PlayEffect White
             PlayAlertSoundPositional 9 300
             CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
             CustomAlertSoundOptional "Diablo2\26.mp3" 300
@@ -2030,6 +2030,8 @@ Import "自定義過濾/自定義配置.filter" Optional
             CustomAlertSoundOptional "bubu\bubu-加油.mp3" 200
             CustomAlertSoundOptional "Diablo2\28.mp3" 200
             CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_事嗎.mp3" 300
+            MinimapIcon 2 White UpsideDownHouse
+            PlayEffect White Temp
             DisableDropSoundIfAlertSound
 
         #end
@@ -3556,9 +3558,9 @@ Import "自定義過濾/自定義配置.filter" Optional
         SetFontSize 40
         DisableDropSoundIfAlertSound
 
-    Show # 高價族裔輔助寶石
+    Show # 高價族裔輔助寶石(烏爾尼多的擁抱|阿茲里的共融|賽拉斯的饑渴|達拉的渴望|她的宣告|瑞佛的狂暴|烏特雷的出走|托沃的寧靜|卡塔爾的恢復|沃拉娜的圍攻|阿特路伊的出血|索伏的燃焰|烏特雷的占卜術|萊基亞塔的流動|神使之心|艾許的光芒|烏特雷的徵兆|西里的牽引|倫達之風|澤佛伊的惡名|梅德偉的殞落|阿姆那姆的稅賦|裂痕領主的裂隙|莫里根的洞察)
         Class "Support Gems"
-        BaseType "Garukhan's Resolve" "Uul-Netol's Embrace" "Rakiata's Flow" "Rigwald's Ferocity" "Dialla's Desire" "Breachlord's Amalgam" "Vorana's Siege" "Tul's Stillness" "Uhtred's Exodus" "Olroth's Conviction" "Esh's Radiance" "Xoph's Pyre" "Her Declaration" "Uhtred's Omen" "Uhtred's Augury" "Catha's Brilliance" "Seraph's Heart" "Arbiter's Ignition" "Uhtred's Constellation" "Breachlord's Rift" "Tecrod's Revenge" "Ailith's Chimes" "Zerphi's Infamy"
+        BaseType "Uul-Netol's Embrace" "Atziri's Communion" "Silas' Hunger" "Dialla's Desire" "Her Declaration" "Rigwald's Ferocity" "Uhtred's Exodus" "Tul's Stillness" "Khatal's Rejuvenation" "Vorana's Siege" "Atalui's Bloodletting" "Xoph's Pyre" "Uhtred's Augury" "Rakiata's Flow" "Seraph's Heart" "Esh's Radiance" "Uhtred's Omen" "Hyrri's Draw" "Lundara's Gale" "Zerphi's Infamy" "Medved's Felling" "Amanamu's Tithe" "Breachlord's Rift" "Mórrigan's Insight"
         SetTextColor 255 0 0 255
         SetBackgroundColor 255 255 255
         SetBorderColor 255 0 0 255

@@ -4,6 +4,8 @@
 *.png
 *.credentials
 *.mtx
+*.build
+*.data
 ETrade/
 EShop/
 
