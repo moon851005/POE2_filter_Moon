@@ -374,7 +374,7 @@ Import "自定義過濾/自定義配置.filter" Optional
         CustomAlertSoundOptional "bubu\bubu-點金石.mp3" 100
         CustomAlertSoundOptional "Diablo2\28.mp3" 100
         CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 100
-        MinimapIcon 1 Yellow Diamond
+        MinimapIcon 2 Yellow Diamond
         PlayEffect Yellow Temp
         DisableDropSoundIfAlertSound
 
@@ -389,8 +389,8 @@ Import "自定義過濾/自定義配置.filter" Optional
         CustomAlertSoundOptional "bubu\bubu-混沌石.mp3" 300
         CustomAlertSoundOptional "Diablo2\27.mp3" 200
         CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 300
-        MinimapIcon 0 Yellow Diamond
-        PlayEffect Yellow Temp
+        MinimapIcon 1 Yellow Diamond
+        PlayEffect Yellow
         DisableDropSoundIfAlertSound
 
     Show # 高階混沌石
@@ -403,9 +403,9 @@ Import "自定義過濾/自定義配置.filter" Optional
         PlayAlertSoundPositional ShChaos 300
         CustomAlertSoundOptional "bubu\bubu-混沌石.mp3" 300
         CustomAlertSoundOptional "Diablo2\27.mp3" 200
-        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 300
+        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 300
         MinimapIcon 0 Yellow Diamond
-        PlayEffect Yellow Temp
+        PlayEffect Yellow
         DisableDropSoundIfAlertSound
 
     Show # 完美混沌石
@@ -434,7 +434,7 @@ Import "自定義過濾/自定義配置.filter" Optional
         CustomAlertSoundOptional "bubu\bubu-富豪石.mp3" 300
         CustomAlertSoundOptional "Diablo2\28.mp3" 200
         CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 300
-        MinimapIcon 1 Yellow Diamond
+        MinimapIcon 2 Yellow Diamond
         PlayEffect Yellow Temp
         DisableDropSoundIfAlertSound
 
@@ -449,7 +449,7 @@ Import "自定義過濾/自定義配置.filter" Optional
         CustomAlertSoundOptional "bubu\bubu-富豪石.mp3" 300
         CustomAlertSoundOptional "Diablo2\27.mp3" 200
         CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 300
-        MinimapIcon 0 Yellow Diamond
+        MinimapIcon 1 Yellow Diamond
         PlayEffect Yellow Temp
         DisableDropSoundIfAlertSound
 
@@ -506,10 +506,10 @@ Import "自定義過濾/自定義配置.filter" Optional
         SetFontSize 43
         PlayAlertSoundPositional ShExalted 100
         CustomAlertSoundOptional "bubu\bubu-崇高石.mp3" 100
-        CustomAlertSoundOptional "Diablo2\27.mp3" 100
-        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 100
+        CustomAlertSoundOptional "Diablo2\41.mp3" 150
+        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_富有被射中的覺悟才有資格開槍2.mp3" 300
         MinimapIcon 2 Orange Diamond
-        PlayEffect Orange
+        PlayEffect Orange Temp
         DisableDropSoundIfAlertSound
 
     Show # 高階崇高石
@@ -520,9 +520,9 @@ Import "自定義過濾/自定義配置.filter" Optional
         SetBorderColor 255 200 0
         SetFontSize 45
         PlayAlertSoundPositional ShExalted 300
-        CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
-        CustomAlertSoundOptional "Diablo2\26.mp3" 300
-        CustomAlertSoundOptional "Lelouch\Lelouch-夏陸陸.mp3" 300
+        CustomAlertSoundOptional "bubu\bubu-水啦.mp3" 300
+        CustomAlertSoundOptional "Diablo2\27.mp3" 300
+        CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_若無力是罪惡.mp3" 300
         MinimapIcon 1 Orange Diamond
         PlayEffect Orange
         DisableDropSoundIfAlertSound
@@ -550,7 +550,7 @@ Import "自定義過濾/自定義配置.filter" Optional
         SetBorderColor 255 200 0
         SetFontSize 45
         PlayAlertSoundPositional ShDivine 300
-        CustomAlertSoundOptional "bubu\bubu-神聖石.mp3" 300
+        CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
         CustomAlertSoundOptional "Diablo2\26.mp3" 300
         CustomAlertSoundOptional "Lelouch\Lelouch-夏陸陸.mp3" 300
         MinimapIcon 0 Orange Moon
@@ -565,10 +565,10 @@ Import "自定義過濾/自定義配置.filter" Optional
         SetBorderColor 255 200 0
         SetFontSize 43
         PlayAlertSoundPositional ShDivine 300
-        CustomAlertSoundOptional "bubu\bubu-水啦.mp3" 300
+        CustomAlertSoundOptional "bubu\bubu-要發財了.mp3" 300
         CustomAlertSoundOptional "Diablo2\26.mp3" 300
         CustomAlertSoundOptional "Lelouch\Lelouch-夏陸陸.mp3" 300
-        MinimapIcon 1 Blue Moon
+        MinimapIcon 0 Blue Moon
         PlayEffect Blue
         DisableDropSoundIfAlertSound
 
@@ -587,9 +587,9 @@ Import "自定義過濾/自定義配置.filter" Optional
         PlayEffect Yellow Temp
         DisableDropSoundIfAlertSound
 
-    Show # 瓦爾栽培寶珠
+    Show # 瓦爾栽培寶珠 堯馬克奉獻寶珠 科佩克奉獻寶珠 卡瑪薩奉獻寶珠 伊果奉獻寶珠
         Class "Stackable Currency"
-        BaseType "Vaal Cultivation Orb"
+        BaseType == "Vaal Cultivation Orb" "Yaomac's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Kamasa's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
         SetTextColor 255 72 0
         SetBackgroundColor 80 0 0
         SetBorderColor 255 191 105
@@ -1726,51 +1726,6 @@ Import "自定義過濾/自定義配置.filter" Optional
     #end
 #L1 5 裝備
     #L2 5.1 傳奇
-        Show # 傳奇裝備(雙重腐化)
-            Rarity == Unique
-            TwiceCorrupted True
-            SetTextColor 175 96 37
-            SetBackgroundColor 82 18 18 255
-            SetBorderColor 255 0 0
-            SetFontSize 45
-            PlayAlertSoundPositional 1 300
-            CustomAlertSoundOptional "bubu\bubu-傳說裝備.mp3" 300
-            CustomAlertSoundOptional "Diablo2\33.mp3" 300
-            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_世界聽命於我.mp3" 300
-            MinimapIcon 1 Red UpsideDownHouse
-            PlayEffect Red
-            DisableDropSoundIfAlertSound
-
-        Show # 瓦爾獨特詞綴
-            Rarity == Unique
-            IsVaalUnique True
-            SetTextColor 175 96 37
-            SetBackgroundColor 82 18 18 255
-            SetBorderColor 255 0 0
-            SetFontSize 42
-            PlayAlertSoundPositional 1 300
-            CustomAlertSoundOptional "bubu\bubu-傳說裝備.mp3" 300
-            CustomAlertSoundOptional "Diablo2\33.mp3" 300
-            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_世界聽命於我.mp3" 300
-            MinimapIcon 2 Red UpsideDownHouse
-            PlayEffect Red
-            DisableDropSoundIfAlertSound
-
-        Show # 瓦爾傳奇
-            Rarity == Unique
-            IsVaalUnique True
-            SetTextColor 175 96 37
-            SetBackgroundColor 82 18 18 255
-            SetBorderColor 255 0 0
-            SetFontSize 42
-            PlayAlertSoundPositional 1 300
-            CustomAlertSoundOptional "bubu\bubu-傳說裝備.mp3" 300
-            CustomAlertSoundOptional "Diablo2\33.mp3" 300
-            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_世界聽命於我.mp3" 300
-            MinimapIcon 2 Red UpsideDownHouse
-            PlayEffect Red
-            DisableDropSoundIfAlertSound
-
         Show #罕見傳奇基底(重革腰帶[獵首]|實用腰帶[魔血]|黃金護符[儀式通道])
             Rarity = Unique
             BaseType "Heavy Belt" "Utility Belt" "Golden Charm"
@@ -1848,6 +1803,51 @@ Import "自定義過濾/自定義配置.filter" Optional
             PlayEffect Orange
             DisableDropSoundIfAlertSound
 
+        Show # 傳奇裝備(雙重腐化)
+            Rarity == Unique
+            TwiceCorrupted True
+            SetTextColor 175 96 37
+            SetBackgroundColor 82 18 18 255
+            SetBorderColor 255 0 0
+            SetFontSize 45
+            PlayAlertSoundPositional 1 300
+            CustomAlertSoundOptional "bubu\bubu-傳說裝備.mp3" 300
+            CustomAlertSoundOptional "Diablo2\33.mp3" 300
+            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_世界聽命於我.mp3" 300
+            MinimapIcon 1 Red UpsideDownHouse
+            PlayEffect Red
+            DisableDropSoundIfAlertSound
+
+        Show # 瓦爾獨特詞綴
+            Rarity == Unique
+            HasVaalUniqueMod True
+            SetTextColor 175 96 37
+            SetBackgroundColor 82 18 18 255
+            SetBorderColor 255 0 0
+            SetFontSize 42
+            PlayAlertSoundPositional 1 300
+            CustomAlertSoundOptional "bubu\bubu-傳說裝備.mp3" 300
+            CustomAlertSoundOptional "Diablo2\33.mp3" 300
+            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_世界聽命於我.mp3" 300
+            MinimapIcon 2 Red UpsideDownHouse
+            PlayEffect Red
+            DisableDropSoundIfAlertSound
+
+        Show # 瓦爾傳奇
+            Rarity == Unique
+            IsVaalUnique True
+            SetTextColor 175 96 37
+            SetBackgroundColor 82 18 18 255
+            SetBorderColor 255 0 0
+            SetFontSize 42
+            PlayAlertSoundPositional 1 300
+            CustomAlertSoundOptional "bubu\bubu-傳說裝備.mp3" 300
+            CustomAlertSoundOptional "Diablo2\33.mp3" 300
+            CustomAlertSoundOptional "Lelouch\Lelouch-魯路修_世界聽命於我.mp3" 300
+            MinimapIcon 2 Red UpsideDownHouse
+            PlayEffect Red
+            DisableDropSoundIfAlertSound
+
         Show # 傳奇裝備(全)
             Rarity == Unique
             SetTextColor 227 92 9 220
@@ -1864,7 +1864,48 @@ Import "自定義過濾/自定義配置.filter" Optional
 
         #end
     #L2 5.2 珠寶
+        Show # 時迭鑽石
+            Rarity <= Rare
+            Class "Jewel"
+            BaseType "Time-Lost Diamond"
+            SetTextColor 209 232 255
+            SetBackgroundColor 10 10 50
+            SetBorderColor 255 200 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 時迭藍玉
+            Rarity <= Rare
+            Class "Jewel"
+            BaseType "Time-Lost Sapphire"
+            SetTextColor 70 200 200
+            SetBackgroundColor 10 10 50
+            SetBorderColor 255 200 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 時迭紅玉
+            Rarity <= Rare
+            Class "Jewel"
+            BaseType "Time-Lost Ruby"
+            SetTextColor 200 35 35
+            SetBackgroundColor 50 10 10
+            SetBorderColor 255 200 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
+        Show # 時迭翠綠碧雲
+            Rarity <= Rare
+            Class "Jewel"
+            BaseType "Time-Lost Emerald"
+            SetTextColor 71 161 103
+            SetBackgroundColor 10 50 10
+            SetBorderColor 255 200 0
+            SetFontSize 45
+            DisableDropSoundIfAlertSound
+
         Show # %H2 鑽石
+            Rarity <= Rare
             Class "Jewel"
             BaseType "Diamond"
             SetTextColor 209 232 255
@@ -1874,6 +1915,7 @@ Import "自定義過濾/自定義配置.filter" Optional
             DisableDropSoundIfAlertSound
 
         Show # %H2 藍玉
+            Rarity <= Rare
             Class "Jewel"
             BaseType "Sapphire"
             SetTextColor 70 200 200
@@ -1883,6 +1925,7 @@ Import "自定義過濾/自定義配置.filter" Optional
             DisableDropSoundIfAlertSound
 
         Show # %H2 紅玉
+            Rarity <= Rare
             Class "Jewel"
             BaseType "Ruby"
             SetTextColor 200 35 35
@@ -1892,6 +1935,7 @@ Import "自定義過濾/自定義配置.filter" Optional
             DisableDropSoundIfAlertSound
 
         Show # %H2 翠綠碧雲
+            Rarity <= Rare
             Class "Jewel"
             BaseType "Emerald"
             SetTextColor 71 161 103
@@ -1979,6 +2023,9 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             MinimapIcon 0 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
+            CustomAlertSoundOptional "bubu\bubu-特殊裝備.mp3" 200
+            CustomAlertSoundOptional "Diablo2\11.mp3" 200
+            CustomAlertSoundOptional "Lelouch\Lelouch-羅伊德_殘念.mp3" 300
             DisableDropSoundIfAlertSound
 
         Show # 卓越 單孔>雙孔
@@ -1992,6 +2039,9 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             MinimapIcon 0 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
+            CustomAlertSoundOptional "bubu\bubu-特殊裝備.mp3" 200
+            CustomAlertSoundOptional "Diablo2\11.mp3" 200
+            CustomAlertSoundOptional "Lelouch\Lelouch-羅伊德_殘念.mp3" 300
             DisableDropSoundIfAlertSound
 
         Show # 卓越 高品質裝備(26~30)
@@ -2004,18 +2054,9 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetFontSize 45
             MinimapIcon 0 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
-            DisableDropSoundIfAlertSound
-
-        Show # %H2 卓越 高品質裝備(20~25)
-            Corrupted False
-            Quality > 20
-            Rarity <= Rare
-            SetTextColor 30 30 30
-            SetBackgroundColor 255 221 100
-            SetBorderColor 255 255 255
-            SetFontSize 43
-            MinimapIcon 1 Yellow UpsideDownHouse
-            PlayEffect Yellow Temp
+            CustomAlertSoundOptional "bubu\bubu-特殊裝備.mp3" 200
+            CustomAlertSoundOptional "Diablo2\11.mp3" 200
+            CustomAlertSoundOptional "Lelouch\Lelouch-羅伊德_殘念.mp3" 300
             DisableDropSoundIfAlertSound
 
         Show # 點機會石基底 重革腰帶(獵首)|實用腰帶(魔血)|巨型重槌(信仰之錘)|吸血長劍(艾格納)|奢華之冠(受祈聖君)
@@ -2058,7 +2099,7 @@ Import "自定義過濾/自定義配置.filter" Optional
             DisableDropSoundIfAlertSound
 
         Show # 深淵戒指
-            BaseType "Breach Ring"
+            BaseType "Abyssal Signet"
             SetTextColor 147 169 59
             SetBackgroundColor 59 67 26
             SetBorderColor 147 169 59
@@ -2466,6 +2507,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
         Show # 其他基底(魔法) [Tier5+]
             Class "Claws" "Daggers" "Wands" "One Hand Swords" "One Hand Axes" "One Hand Maces" "Sceptres" "Spears" "Flails" "Bows" "Staves" "Two Hand Swords" "Two Hand Axes" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Fishing Rods" "Quivers" "Tower Shields" "Targes" "Crest Shields" "Foci" "Gloves" "Boots" "Body Armours" "Helmets" "Buckler" "Amulets" "Rings" "Belts" "Talisman"
+            Rarity == Magic
             UnidentifiedItemTier >= 5
             SetBorderColor 255 255 0
             SetFontSize 42
@@ -2481,6 +2523,18 @@ Import "自定義過濾/自定義配置.filter" Optional
             SetBorderColor 255 255 0
             SetFontSize 42
             MinimapIcon 2 Yellow UpsideDownHouse
+            PlayEffect Yellow Temp
+            DisableDropSoundIfAlertSound
+
+        Show # %H2 卓越 高品質裝備(20~25)
+            Corrupted False
+            Quality > 20
+            Rarity <= Rare
+            SetTextColor 30 30 30
+            SetBackgroundColor 255 221 100
+            SetBorderColor 255 255 255
+            SetFontSize 43
+            MinimapIcon 1 Yellow UpsideDownHouse
             PlayEffect Yellow Temp
             DisableDropSoundIfAlertSound
 
@@ -3466,7 +3520,7 @@ Import "自定義過濾/自定義配置.filter" Optional
         SetBorderColor 184 218 242
         SetFontSize 40
         CustomAlertSoundOptional "bubu\bubu-功能藥劑.mp3" 300
-        CustomAlertSoundOptional "Diablo2\7.mp3" 300
+        CustomAlertSoundOptional "Diablo2\8.mp3" 300
         CustomAlertSoundOptional "Lelouch\Lelouch-水滴.mp3" 300
         MinimapIcon 1 Green Raindrop
         DisableDropSoundIfAlertSound
@@ -3583,7 +3637,7 @@ Import "自定義過濾/自定義配置.filter" Optional
 
     Show # 族裔輔助寶石
         Class "Support Gems"
-        BaseType "'s" "s'"
+        BaseType "'s" "s'" "Prototype Seventeen"
         SetTextColor 27 162 155
         SetBackgroundColor 82 18 18 255
         SetBorderColor 210 0 220
